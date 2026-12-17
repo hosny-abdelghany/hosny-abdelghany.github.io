@@ -48,6 +48,17 @@
     chips.appendChild(a);
   });
 
+  if (key === "1") {
+    var cta = document.getElementById("quizCta");
+    if (cta) {
+      var ql = document.createElement("a");
+      ql.className = "quiz-cta";
+      ql.href = "quiz-u1.html";
+      ql.textContent = "✎ امتحن نفسك في الوحدة الأولى — ١٥ سؤال";
+      cta.appendChild(ql);
+    }
+  }
+
   function preload(i) {
     if (i >= 0 && i < items.length) { var im = new Image(); im.src = src(items[i].page); }
   }
