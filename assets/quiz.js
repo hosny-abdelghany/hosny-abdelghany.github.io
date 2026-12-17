@@ -183,7 +183,7 @@
     num.textContent = ar(score);
     var of = document.createElement("span");
     of.className = "score-of";
-    of.textContent = " / " + ar(Q.length);
+    of.textContent = " من خمسة عشر";
     big.appendChild(num); big.appendChild(of);
     var who = document.createElement("p");
     who.className = "score-name";
