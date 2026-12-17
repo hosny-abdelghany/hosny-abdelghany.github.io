@@ -50,14 +50,14 @@
   }
 
   function header(txt) {
-    count.textContent = txt || ("سؤال " + ar(idx + 1) + " من " + ar(Q.length));
+    count.textContent = txt || ("سؤال " + ar(idx + 1) + " من خمسة عشر");
     fill.style.width = (txt ? 0 : (idx / Q.length * 100)) + "%";
   }
 
   function waLink() {
     var msg = "امتحان الوحدة الأولى — عالم رقمي (الصف الأول الإعدادي)\n" +
       "الاسم: " + student + "\n" +
-      "الدرجة: " + ar(score) + " من " + ar(Q.length) + "\n" +
+      "الدرجة: " + ar(score) + " من خمسة عشر\n" +
       "عدد الغلط: " + ar(Q.length - score);
     return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg).replace(/%20/g, "+");
   }
