@@ -54,7 +54,7 @@
       var ql = document.createElement("a");
       ql.className = "quiz-cta";
       ql.href = "quiz-u1.html";
-      ql.textContent = "✎ امتحن نفسك في الوحدة الأولى — ١٥ سؤال";
+      ql.innerHTML = '✎ امتحن نفسك في الوحدة الأولى — <b class="cta-num">١٥</b> سؤال';
       cta.appendChild(ql);
     }
   }
