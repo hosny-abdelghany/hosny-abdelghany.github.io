@@ -2,7 +2,11 @@ window.PARAS = {
  "order": [
   "g3",
   "g4",
-  "g5"
+  "g5",
+  "g6",
+  "p1",
+  "p2",
+  "p3"
  ],
  "grades": {
   "g3": {
@@ -145,6 +149,143 @@ window.PARAS = {
     {
      "t": "بيلي وند",
      "en": "Billie Wind",
+     "p": 3
+    }
+   ]
+  },
+  "g6": {
+   "label": "الصف السادس الابتدائي",
+   "short": "سادسة ابتدائي",
+   "total": 3,
+   "count": "خمسة",
+   "paras": [
+    {
+     "t": "رأس محمد",
+     "en": "Ras Mohamed",
+     "p": 1
+    },
+    {
+     "t": "الطقس في مصر",
+     "en": "Weather in Egypt",
+     "p": 1
+    },
+    {
+     "t": "موارد من صنع الإنسان",
+     "en": "Man-Made Resources",
+     "p": 2
+    },
+    {
+     "t": "مدينة الجلالة",
+     "en": "Al Galala City",
+     "p": 2
+    },
+    {
+     "t": "موفري المية",
+     "en": "Water Savers",
+     "p": 3
+    }
+   ]
+  },
+  "p1": {
+   "label": "الصف الأول الإعدادي",
+   "short": "أولى إعدادي",
+   "total": 2,
+   "count": "أربعة",
+   "paras": [
+    {
+     "t": "يوم في حياتي الرقمية",
+     "en": "A Day in My Digital Life",
+     "p": 1
+    },
+    {
+     "t": "التعلم في مجموعات",
+     "en": "Learning in Groups",
+     "p": 1
+    },
+    {
+     "t": "دكتور جمال حمدان",
+     "en": "Dr. Gamal Hemdan",
+     "p": 2
+    },
+    {
+     "t": "أحلامي وخطتي للمستقبل",
+     "en": "My Future Dreams and Career Plans",
+     "p": 2
+    }
+   ]
+  },
+  "p2": {
+   "label": "الصف الثاني الإعدادي",
+   "short": "ثانية إعدادي",
+   "total": 3,
+   "count": "ستة",
+   "paras": [
+    {
+     "t": "مدونة عن يوم في حياة جيل ألفا",
+     "en": "A Day in the Life of a Gen-Alpha Teen",
+     "p": 1
+    },
+    {
+     "t": "نصائح لحماية الخصوصية على الإنترنت",
+     "en": "Tips to Protect Your Online Privacy",
+     "p": 1
+    },
+    {
+     "t": "تحدي واجهته وتغلبت عليه",
+     "en": "A Challenge I Faced and Overcame",
+     "p": 2
+    },
+    {
+     "t": "إيميل عن نوع الفن اللي بحبه",
+     "en": "An Email About the Art I Love",
+     "p": 2
+    },
+    {
+     "t": "بوست عن دولة نفسي أزورها",
+     "en": "A Country I Would Like to Visit",
+     "p": 3
+    },
+    {
+     "t": "سيرة شخص قدوتي",
+     "en": "A Biography of My Role Model",
+     "p": 3
+    }
+   ]
+  },
+  "p3": {
+   "label": "الصف الثالث الإعدادي",
+   "short": "تالتة إعدادي",
+   "total": 3,
+   "count": "ستة",
+   "paras": [
+    {
+     "t": "القيم اللي بقتدي بيها",
+     "en": "What I Stand For",
+     "p": 1
+    },
+    {
+     "t": "أهمية التواصل",
+     "en": "The Importance of Communication",
+     "p": 1
+    },
+    {
+     "t": "إيميل عن فوائد الذكاء الاصطناعي",
+     "en": "An Email About AI",
+     "p": 2
+    },
+    {
+     "t": "تحسين عادات وقت الشاشة",
+     "en": "How Can You Improve Your Screen Time?",
+     "p": 2
+    },
+    {
+     "t": "مراجعة مشروع مجموعتنا",
+     "en": "Our Design Project",
+     "p": 3
+    },
+    {
+     "t": "قصة قصيرة",
+     "en": "My Story",
      "p": 3
     }
    ]
