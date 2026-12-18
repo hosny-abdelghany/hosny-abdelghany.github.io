@@ -3,13 +3,19 @@
   if (!B) return;
   var AR = "٠١٢٣٤٥٦٧٨٩";
   function ar(n) { return String(n).split("").map(function (c) { return /[0-9]/.test(c) ? AR[+c] : c; }).join(""); }
-  function src(page) { return "pages/p-" + (page < 10 ? "0" + page : page) + ".webp"; }
+  function src(page) { return "pages/p1v2-" + (page < 10 ? "0" + page : page) + ".webp"; }
 
   var params = new URLSearchParams(location.search);
   var key = params.get("u") || "1";
   var unit = null, items = [], title = "", sub = "";
 
-  if (key === "answers") {
+  if (key === "paragraphs") {
+    title = "قسم البراجرافات";
+    sub = "أهم أربعة براجرافات في المنهج";
+    items = B.paragraphs.pages.map(function (p, i) {
+      return { page: p, label: "براجرافات — صفحة " + ar(i + 1) };
+    });
+  } else if (key === "answers") {
     title = "الإجابات";
     sub = "إجابات تدريبات الوحدات الست";
     items = B.answers.pages.map(function (p, i) {
@@ -38,7 +44,7 @@
 
   var chips = document.getElementById("unitChips");
   var chipData = B.units.map(function (u) { return { k: String(u.n), t: u.ar.replace("الوحدة ", "") }; })
-    .concat([{ k: "answers", t: "الإجابات" }]);
+    .concat([{ k: "paragraphs", t: "البراجرافات" }, { k: "answers", t: "الإجابات" }]);
   chipData.forEach(function (c) {
     var a = document.createElement("a");
     a.className = "chip-link";
