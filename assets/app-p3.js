@@ -3,7 +3,7 @@
   if (!B) return;
   var AR = "٠١٢٣٤٥٦٧٨٩";
   function ar(n) { return String(n).split("").map(function (c) { return /[0-9]/.test(c) ? AR[+c] : c; }).join(""); }
-  function src(page) { return "pages/p3-" + (page < 10 ? "0" + page : page) + ".webp"; }
+  function src(page) { return "pages/p3v2-" + (page < 10 ? "0" + page : page) + ".webp"; }
 
   var params = new URLSearchParams(location.search);
   var key = params.get("u") || "intro";
