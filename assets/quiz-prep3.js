@@ -38,6 +38,7 @@
       if (scores[u.n] !== undefined) {
         var sp = document.createElement("span");
         sp.className = "tab-score";
+        sp.setAttribute("dir", "ltr");
         sp.textContent = ar(scores[u.n]) + "/" + ar(u.items.length);
         b.appendChild(sp);
       }
@@ -203,7 +204,7 @@
     count.textContent = "خلصت امتحان الوحدة " + ar(unit);
     scores[unit] = score;
     scoreEl.style.display = "";
-    scoreEl.textContent = "الدرجة: " + ar(score) + " / " + ar(total());
+    scoreEl.textContent = "الدرجة: " + ar(score) + " من " + ar(total());
     renderTabs();
 
     var pct = Math.round(score / total() * 100);
