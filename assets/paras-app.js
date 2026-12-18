@@ -26,7 +26,7 @@
 
   document.title = "مذكرة البراجرافات — " + G.short + " | مستر حسني عبدالغني";
   document.getElementById("unitTitle").textContent = "مذكرة البراجرافات — " + G.short;
-  document.getElementById("unitSub").textContent = G.count + " براجرافات · كلمات مساعدة وسؤال امتحان لكل براجراف";
+  document.getElementById("unitSub").textContent = G.count + " براجرافات · كلمات مساعدة وسؤال امتحان";
 
   var grades = document.getElementById("gradeChips");
   P.order.forEach(function (k) {
