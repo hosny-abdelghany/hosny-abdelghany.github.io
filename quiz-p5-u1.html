@@ -3,82 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>امتحان إلكتروني — الوحدة الأولى: Food, Nature, and Culture | خامسة ابتدائي</title>
-<meta name="description" content="امتحان إلكتروني على الوحدة الأولى لخامسة ابتدائي — اختيار من متعدد، صح/غلط، إكمال، مطابقة، ترتيب الجملة، قراءة قطعة، وكتابة. مستويين: متوسط وفوق متوسط، تصحيح تلقائي ومراجعة الأخطاء، من غير تسجيل.">
+<title>امتحان الوحدة الأولى — خامسة ابتدائي | مستر حسني عبدالغني</title>
+<meta name="description" content="امتحان إلكتروني على الوحدة الأولى (Food, Nature, and Culture) لخامسة ابتدائي — مستويين: متوسط وفوق متوسط، الدرجة بتظهر في الآخر، وابعت نتيجتك لمستر حسني على واتساب، من غير تسجيل.">
 <meta name="theme-color" content="#8c1c24">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1c24'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23fdf7ee' font-family='serif'%3E%D8%AD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css?v=12">
 <style>
-.ex-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.ex-tab{
-  flex:0 0 auto;display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;
-  border-radius:999px;border:1px solid #ded0bf;background:#fff;color:var(--maroon-dark);
-  font-family:inherit;font-weight:800;font-size:.86rem;cursor:pointer;
-}
-.ex-tab[aria-current="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff}
-.ex-tab .tab-score{font-size:.72rem;font-weight:800;background:#e3efe9;color:#1f6f5c;border-radius:999px;padding:1px 7px}
-.ex-tab[aria-current="true"] .tab-score{background:rgba(255,255,255,.22);color:#fff}
-.ex-type{margin:0 0 6px;font-size:.74rem;font-weight:800;color:#1f6f5c;background:#e3efe9;border:1px solid #cfe2d9;border-radius:999px;padding:2px 10px;display:inline-block}
-.q-text.q-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;font-size:1.06rem;line-height:1.75}
-.opt.opt-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif}
-.ans-wrap{display:grid;gap:0}
-.ans-input{
-  width:100%;min-height:52px;border-radius:12px;border:1px solid #ded0bf;background:#fff;
-  padding:10px 14px;font-size:1rem;color:var(--ink);
-  direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;
-}
-.ans-input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--maroon)}
-.ans-input.ans-ok{border-color:#1f6f5c;background:#eaf5f0}
-.ans-input.ans-bad{border-color:#b3261e;background:#fdeeec}
-.ans-hint{margin:8px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
-.wordbox{margin:0 0 12px;padding:10px 12px;border:1px dashed #d8c6ae;border-radius:12px;background:#fdf7ee;font-size:.9rem;line-height:1.9;color:var(--maroon-dark);font-weight:700}
-.wordbox span{direction:ltr;display:inline-block;font-family:Georgia,"Times New Roman",serif;background:#fff;border:1px solid #e5d8c6;border-radius:8px;padding:1px 8px;margin:0 4px}
-.passage{margin:0 0 14px;padding:12px 14px;border:1px solid #e5d8c6;border-radius:12px;background:#fffdf8}
+.q-en{direction:ltr;text-align:left}
+.opt-text.q-en{direction:ltr;text-align:left}
+.hint{margin:10px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
+.wordbox{margin:0 0 12px;padding:10px 12px;border:1px dashed #d8c6ae;border-radius:12px;background:var(--cream);font-size:.9rem;line-height:1.9;color:var(--maroon-dark);font-weight:700}
+.wordbox span{direction:ltr;display:inline-block;background:#fff;border:1px solid #e5d8c6;border-radius:8px;padding:1px 8px;margin:0 4px}
+.passage{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
 .passage-title{margin:0 0 6px;font-weight:800;color:var(--maroon-dark);font-size:.92rem}
-.passage-body{margin:0;direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;font-size:.98rem;line-height:1.85;color:var(--ink)}
+.passage-body{margin:0;direction:ltr;text-align:left;font-size:.97rem;line-height:1.9;color:var(--ink)}
 .match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media (max-width:420px){.match{grid-template-columns:1fr}}
 .match-col{display:grid;gap:8px;align-content:start}
 .match-item{
-  position:relative;display:flex;align-items:flex-start;gap:8px;min-height:46px;
+  display:flex;align-items:flex-start;gap:8px;min-height:46px;text-align:left;
   border:1px solid #ded0bf;border-radius:12px;background:#fff;padding:8px 10px;
-  font-family:Georgia,"Times New Roman",serif;direction:ltr;text-align:left;font-size:.92rem;
-  color:var(--ink);cursor:pointer;line-height:1.6;
+  font-family:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;line-height:1.6;
+  direction:ltr;
 }
-.match-item.sel{border-color:var(--maroon);background:#f7efe6;box-shadow:0 0 0 2px rgba(140,28,36,.12)}
-.match-item.done{border-color:#1f6f5c;background:#eaf5f0}
-.match-item.bad{border-color:#b3261e;background:#fdeeec}
-.match-num{flex:0 0 auto;width:22px;height:22px;border-radius:999px;background:var(--maroon);color:#fff;font-size:.74rem;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif}
-.match-item.done .match-num{background:#1f6f5c}
-.match-item.bad .match-num{background:#b3261e}
+.match-item.sel{border-color:var(--maroon);background:#f7efe6}
+.match-item.done{border-color:var(--maroon);background:#f7efe6}
+.match-num{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#f2e9dc;color:var(--maroon-dark);font-size:.74rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.match-item.done .match-num{background:var(--maroon);color:#fff}
 .order-src{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
 .chip-word{
   border:1px solid #ded0bf;background:#fff;border-radius:10px;padding:8px 12px;min-height:42px;
-  font-family:Georgia,"Times New Roman",serif;direction:ltr;font-size:.95rem;color:var(--ink);cursor:pointer;
+  direction:ltr;font-family:inherit;font-size:.95rem;color:var(--ink);cursor:pointer;
 }
-.chip-word:active{transform:scale(.98)}
-.order-line{
-  min-height:56px;border:1px dashed #cdbca6;border-radius:12px;background:#fffdf8;
-  padding:8px 10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;
-  font-family:Georgia,"Times New Roman",serif;direction:ltr;
-}
-.order-line .chip-word{background:#f2e9dc;border-color:#d8c6ae}
-.order-line .ph{font-family:system-ui,sans-serif;font-size:.82rem;color:var(--muted)}
-.write-area{
-  width:100%;min-height:120px;border-radius:12px;border:1px solid #ded0bf;background:#fff;padding:10px 14px;
-  font-size:1rem;color:var(--ink);direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;line-height:1.7;
-}
+.order-line{display:flex;flex-wrap:wrap;gap:8px;min-height:54px;align-items:center;border:1px dashed #d8c6ae;border-radius:12px;background:var(--cream);padding:8px 10px}
+.order-line .ph{color:var(--muted);font-size:.84rem}
+.write-area{width:100%;min-height:130px;border-radius:12px;border:1px solid #ded0bf;background:#fff;padding:10px 14px;font-family:inherit;font-size:1rem;color:var(--ink);direction:ltr;text-align:left;line-height:1.8}
 .write-area:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--maroon)}
-.model{margin-top:10px;padding:10px 12px;border:1px solid #d9e6e0;border-radius:12px;background:#f3f8f6}
-.model p{margin:0;direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;font-size:.9rem;line-height:1.8;color:var(--ink)}
-.model .model-head{margin:0 0 4px;font-family:inherit;direction:rtl;text-align:right;font-size:.8rem;font-weight:800;color:#1f6f5c}
 .wc{margin:8px 0 0;font-size:.78rem;color:var(--muted)}
-.shake{animation:sh .35s}
-@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
-.score-all{margin:6px 0 0;font-size:.85rem;font-weight:700;color:var(--maroon-dark)}
-.review-q.q-en,.explain-body.q-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif}
-.review-q.q-en{color:var(--ink)}
-.en-inline{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:Georgia,"Times New Roman",serif;font-weight:700}
+.score-all{margin:6px 0 0;font-size:.85rem;font-weight:800;color:var(--maroon-dark)}
 </style>
 </head>
 <body class="quiz-body">
@@ -95,22 +57,20 @@
   <div class="quiz-head">
     <a class="back-link" href="index.html">→ الرئيسية</a>
     <p class="quiz-eyebrow">امتحان إلكتروني</p>
-    <h1 class="quiz-title">الوحدة الأولى<span dir="ltr" style="display:block;font-size:1.12rem;margin-top:4px">Food, Nature, and Culture</span></h1>
-    <p class="quiz-sub">مستويين: متوسط وفوق متوسط · اختيار من متعدد، صح وغلط، إكمال، مطابقة، ترتيب الجملة، قراءة قطعة، وكتابة · تصحيح فوري · من غير تسجيل</p>
+    <h1 class="quiz-title">الوحدة الأولى — Food, Nature, and Culture</h1>
+    <p class="quiz-sub">مستويين: متوسط وفوق متوسط · الدرجة بتظهر في الآخر · من غير تسجيل</p>
   </div>
-
-  <nav class="ex-tabs" id="exTabs" aria-label="اختيار المستوى"></nav>
 
   <section id="quiz" class="quiz-box" aria-live="polite">
     <div class="quiz-top">
-      <span class="quiz-count" id="qCount">سؤال ١ من ١</span>
-      <span class="quiz-score" id="qScore" style="display:none">الدرجة: ٠</span>
+      <span class="quiz-count" id="qCount">قبل ما نبدأ</span>
+      <span class="quiz-score" id="qScore">الدرجة: ٠</span>
     </div>
     <div class="bar"><span id="barFill"></span></div>
     <div id="qStage"></div>
   </section>
 
-  <p class="quiz-note">الامتحان مبني على كتاب الوزارة — الوحدة الأولى: كلمات النيل والصحراء، ظروف التكرار، قصة الشجرة المعطاءة، الوصفة، والفلير. كل مستوى امتحان لوحده، والدرجة بتظهر في الآخر مع مراجعة الأخطاء. مفيش تسجيل ولا حساب، ومفيش أي حاجة بتتخزن على جهازك.</p>
+  <p class="quiz-note">مفيش تسجيل ولا حساب، ومفيش أي حاجة بتتخزن على جهازك. النتيجة بتوصل لمستر حسني بس لما تدوس زرار الإرسال بعد الامتحان.</p>
 </main>
 
 <footer class="site-footer">
@@ -119,6 +79,7 @@
     <p class="footer-note">المحتوى مبني على كتاب الوزارة — اللغة الإنجليزية لغة أجنبية أولى.</p>
   </div>
 </footer>
+
 <script>
 window.PREP5_EXAM = {
  "levels": [
@@ -230,567 +191,6 @@ window.PREP5_EXAM = {
 }
 ;
 </script>
-<script>
-(function () {
-  var AR = "٠١٢٣٤٥٦٧٨٩";
-  function ar(n) { return String(n).split("").map(function (c) { return /[0-9]/.test(c) ? AR[+c] : c; }).join(""); }
-  var LET = ["أ", "ب", "ج", "د"];
-  var DATA = window.PREP5_EXAM || { levels: [] };
-  var LEVELS = DATA.levels;
-  var scores = {}, finished = {};
-  var li = 0, idx = 0, log = [], answered = false, score = 0;
-
-  var stage = document.getElementById("qStage");
-  var tabs = document.getElementById("exTabs");
-  var count = document.getElementById("qCount");
-  var scoreEl = document.getElementById("qScore");
-  var fill = document.getElementById("barFill");
-
-  function level() { return LEVELS[li]; }
-  function items() { return level().questions; }
-  function points(q) { return q.t === "match" ? q.pairs.length : 1; }
-  function totalPoints() {
-    var t = 0;
-    items().forEach(function (q) { t += points(q); });
-    return t;
-  }
-
-  function norm(s) {
-    return String(s || "").toLowerCase()
-      .replace(/[’‘`´]/g, "'")
-      .replace(/[“”]/g, '"')
-      .replace(/[.,!?;:()\[\]"'\-–—]/g, " ")
-      .replace(/\s+/g, " ").trim();
-  }
-
-  function el(tag, cls, text) {
-    var e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (text !== undefined && text !== null) e.textContent = text;
-    return e;
-  }
-
-  function mixed(cls, label, value) {
-    var p = el("p", cls);
-    p.appendChild(document.createTextNode(label));
-    var sp = el("span", "en-inline", value);
-    p.appendChild(sp);
-    return p;
-  }
-
-  function shuffle(arr) {
-    var a = arr.slice(), i, j, t;
-    for (i = a.length - 1; i > 0; i -= 1) {
-      j = Math.floor(Math.random() * (i + 1));
-      t = a[i]; a[i] = a[j]; a[j] = t;
-    }
-    return a;
-  }
-
-  function renderTabs() {
-    tabs.innerHTML = "";
-    LEVELS.forEach(function (lv, i) {
-      var b = el("button", "ex-tab");
-      b.type = "button";
-      if (i === li) b.setAttribute("aria-current", "true");
-      b.appendChild(document.createTextNode(lv.name));
-      if (finished[lv.id]) {
-        var sp = el("span", "tab-score");
-        sp.setAttribute("dir", "ltr");
-        sp.textContent = ar(scores[lv.id]) + "/" + ar(lv.total);
-        b.appendChild(sp);
-      }
-      b.addEventListener("click", function () {
-        if (i === li) return;
-        li = i;
-        startLevel();
-      });
-      tabs.appendChild(b);
-    });
-  }
-
-  function startLevel() {
-    idx = 0; score = 0; log = []; answered = false;
-    level().total = totalPoints();
-    scoreEl.style.display = "none";
-    renderTabs();
-    question();
-  }
-
-  function header() {
-    count.textContent = "سؤال " + ar(idx + 1) + " من " + ar(items().length);
-    fill.style.width = (idx / items().length * 100) + "%";
-  }
-
-  function addPassage(q) {
-    if (!q.passage) return;
-    var box = el("div", "passage");
-    box.appendChild(el("p", "passage-title", "اقرأ القطعة: " + q.passage.title));
-    box.appendChild(el("p", "passage-body", q.passage.body));
-    stage.appendChild(box);
-  }
-
-  function question() {
-    answered = false;
-    header();
-    var q = items()[idx];
-    stage.innerHTML = "";
-
-    stage.appendChild(el("p", "ex-type", q.s));
-    addPassage(q);
-
-    if (q.t === "mcq" || q.t === "read") {
-      var en = true;
-      stage.appendChild(el("p", "q-text q-en", q.q));
-      var list = el("div", "opts");
-      q.o.forEach(function (opt, i) {
-        var b = el("button", "opt" + (en ? " opt-en" : ""));
-        b.type = "button";
-        b.setAttribute("data-i", i);
-        b.appendChild(el("span", "opt-letter", LET[i]));
-        b.appendChild(el("span", "opt-text", opt));
-        b.addEventListener("click", function () { pick(i, b); });
-        list.appendChild(b);
-      });
-      stage.appendChild(list);
-      return;
-    }
-
-    if (q.t === "tf") {
-      stage.appendChild(el("p", "q-text q-en", q.q));
-      var tl = el("div", "opts");
-      ["صح", "غلط"].forEach(function (opt, i) {
-        var b = el("button", "opt");
-        b.type = "button";
-        b.setAttribute("data-i", i);
-        b.appendChild(el("span", "opt-letter", LET[i]));
-        b.appendChild(el("span", "opt-text", opt));
-        b.addEventListener("click", function () { pickTf(i === 0, b); });
-        tl.appendChild(b);
-      });
-      stage.appendChild(tl);
-      return;
-    }
-
-    if (q.t === "fill") {
-      if (q.box) {
-        var wb = el("p", "wordbox");
-        wb.appendChild(document.createTextNode("اختار من الكلمات: "));
-        q.box.forEach(function (w) { wb.appendChild(el("span", "", w)); });
-        stage.appendChild(wb);
-      }
-      stage.appendChild(el("p", "q-text q-en", q.q));
-      var wrap = el("div", "ans-wrap");
-      var input = el("input", "ans-input");
-      input.type = "text";
-      input.id = "ansInput";
-      input.setAttribute("autocomplete", "off");
-      input.setAttribute("autocapitalize", "off");
-      input.setAttribute("spellcheck", "false");
-      input.setAttribute("placeholder", "اكتب الكلمة أو التعبير بالإنجليزي");
-      var btn = el("button", "btn primary quiz-next", "تحقق من الإجابة");
-      btn.type = "button";
-      btn.id = "ansBtn";
-      var hint = el("p", "ans-hint", "المسافات وحالة الحروف مش بتفرق، والنقطة في آخر الجملة مش شرط.");
-      btn.addEventListener("click", function () { checkFill(input.value); });
-      input.addEventListener("keydown", function (e) {
-        if (e.key === "Enter") { e.preventDefault(); checkFill(input.value); }
-      });
-      wrap.appendChild(input); wrap.appendChild(btn); wrap.appendChild(hint);
-      stage.appendChild(wrap);
-      setTimeout(function () { input.focus(); }, 60);
-      return;
-    }
-
-    if (q.t === "match") {
-      stage.appendChild(el("p", "q-text", q.q));
-      var map = {};        // word index -> meaning index
-      var sel = { w: -1 };
-      var rightOrder = shuffle(q.pairs.map(function (p, i) { return i; }));
-      var wrapM = el("div", "match");
-      var colL = el("div", "match-col");
-      var colR = el("div", "match-col");
-      var wordBtns = [], meanBtns = [];
-
-      function paint() {
-        wordBtns.forEach(function (b, wi) {
-          b.className = "match-item" + (map[wi] !== undefined ? " done" : "") + (sel.w === wi ? " sel" : "");
-          b.querySelector(".match-num").textContent = map[wi] !== undefined ? ar(wi + 1) : "";
-        });
-        meanBtns.forEach(function (b) {
-          var mi = +b.getAttribute("data-mi");
-          var owner = -1;
-          Object.keys(map).forEach(function (k) { if (map[k] === mi) owner = +k; });
-          b.className = "match-item" + (owner >= 0 ? " done" : "") + (owner >= 0 ? " sel" : "");
-          b.querySelector(".match-num").textContent = owner >= 0 ? ar(owner + 1) : "";
-        });
-      }
-
-      q.pairs.forEach(function (p, wi) {
-        var b = el("button", "match-item");
-        b.type = "button";
-        b.appendChild(el("span", "match-num", ""));
-        b.appendChild(el("span", "", p[0]));
-        b.addEventListener("click", function () {
-          if (answered) return;
-          if (map[wi] !== undefined) { delete map[wi]; sel.w = wi; }
-          else sel.w = (sel.w === wi ? -1 : wi);
-          paint();
-        });
-        wordBtns.push(b);
-        colL.appendChild(b);
-      });
-
-      rightOrder.forEach(function (mi) {
-        var b = el("button", "match-item");
-        b.type = "button";
-        b.setAttribute("data-mi", mi);
-        b.appendChild(el("span", "match-num", ""));
-        b.appendChild(el("span", "", q.pairs[mi][1]));
-        b.addEventListener("click", function () {
-          if (answered || sel.w < 0) return;
-          Object.keys(map).forEach(function (k) { if (map[k] === mi) delete map[k]; });
-          map[sel.w] = mi;
-          sel.w = -1;
-          paint();
-        });
-        meanBtns.push(b);
-        colR.appendChild(b);
-      });
-
-      wrapM.appendChild(colL); wrapM.appendChild(colR);
-      stage.appendChild(wrapM);
-      stage.appendChild(el("p", "ans-hint", "دوس على الكلمة الأول، وبعدين دوس على معناها. عشان تشيل ربط، دوس على الكلمة تاني."));
-
-      var mbtn = el("button", "btn primary quiz-next", "تحقق من المطابقة");
-      mbtn.type = "button";
-      mbtn.addEventListener("click", function () { checkMatch(map, wordBtns, meanBtns); });
-      stage.appendChild(mbtn);
-      return;
-    }
-
-    if (q.t === "order") {
-      stage.appendChild(el("p", "q-text", "رتّب الكلمات وعمل جملة صحيحة."));
-      var pool = shuffle(q.words);
-      var chosen = [];
-      var src = el("div", "order-src");
-      var line = el("div", "order-line");
-      var chips = [];
-
-      function paintOrder() {
-        src.innerHTML = "";
-        line.innerHTML = "";
-        chips.forEach(function (c) {
-          if (c.used) return;
-          var b = el("button", "chip-word", c.w);
-          b.type = "button";
-          b.addEventListener("click", function () { if (answered) return; c.used = true; chosen.push(c); paintOrder(); });
-          src.appendChild(b);
-        });
-        if (!chosen.length) line.appendChild(el("span", "ph", "الكلمات هتظهر هنا بالترتيب"));
-        chosen.forEach(function (c, i) {
-          var b = el("button", "chip-word", c.w);
-          b.type = "button";
-          b.addEventListener("click", function () {
-            if (answered) return;
-            chosen.splice(i, 1); c.used = false; paintOrder();
-          });
-          line.appendChild(b);
-        });
-      }
-
-      pool.forEach(function (w) { chips.push({ w: w, used: false }); });
-      paintOrder();
-      stage.appendChild(src);
-      stage.appendChild(line);
-      var obtn = el("button", "btn primary quiz-next", "تحقق من الجملة");
-      obtn.type = "button";
-      obtn.addEventListener("click", function () {
-        if (answered) return;
-        if (chosen.length !== chips.length) { line.classList.add("shake"); setTimeout(function () { line.classList.remove("shake"); }, 400); return; }
-        var mine = chosen.map(function (c) { return c.w; }).join(" ");
-        checkOrder(mine);
-      });
-      stage.appendChild(obtn);
-      return;
-    }
-
-    if (q.t === "write") {
-      stage.appendChild(el("p", "q-text q-en", q.q));
-      var area = el("textarea", "write-area");
-      area.id = "writeArea";
-      area.setAttribute("placeholder", "Write here in English...");
-      var wc = el("p", "wc", "عدد الكلمات: ٠");
-      function upd() {
-        var n = area.value.trim() ? area.value.trim().split(/\s+/).length : 0;
-        wc.textContent = "عدد الكلمات: " + ar(n);
-      }
-      area.addEventListener("input", upd);
-      var wbtn = el("button", "btn primary quiz-next", "سلّم الكتابة");
-      wbtn.type = "button";
-      wbtn.addEventListener("click", function () { checkWrite(area.value); });
-      stage.appendChild(area); stage.appendChild(wc); stage.appendChild(wbtn);
-      return;
-    }
-  }
-
-  function feedback(ok, correctText, typed, note, model) {
-    var box = el("div", "explain" + (ok ? "" : " bad"));
-    box.appendChild(el("p", "explain-head", ok ? "صح ✓" : "الإجابة الصح:"));
-    if (!ok && correctText) {
-      var body = el("p", "explain-body q-en", correctText);
-      box.appendChild(body);
-    }
-    if (typed) box.appendChild(mixed("explain-body", "إجابتك: ", typed));
-    if (note) {
-      var n = el("p", "explain-body", note);
-      box.appendChild(n);
-    }
-    stage.appendChild(box);
-
-    if (model) {
-      var m = el("div", "model");
-      m.appendChild(el("p", "model-head", "نموذج للإجابة — قارن بيه كتابتك:"));
-      m.appendChild(el("p", "", model));
-      stage.appendChild(m);
-    }
-
-    var next = el("button", "btn primary quiz-next", idx === items().length - 1 ? "شوف الدرجة" : "السؤال التالي");
-    next.type = "button";
-    next.addEventListener("click", function () {
-      if (idx === items().length - 1) { result(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
-      idx += 1;
-      question();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-    stage.appendChild(next);
-    next.focus();
-  }
-
-  function pick(i, btn) {
-    if (answered) return;
-    answered = true;
-    var q = items()[idx];
-    var right = q.o.indexOf(q.a);
-    Array.prototype.forEach.call(stage.querySelectorAll(".opt"), function (b) {
-      b.disabled = true;
-      var bi = +b.getAttribute("data-i");
-      if (bi === right) b.classList.add("correct");
-      if (bi === i && i !== right) b.classList.add("wrong");
-    });
-    var ok = i === right;
-    if (ok) score += 1;
-    log.push({ q: q.q, right: q.a, mine: q.o[i], ok: ok });
-    feedback(ok, q.a, ok ? "" : q.o[i]);
-  }
-
-  function pickTf(isTrue, btn) {
-    if (answered) return;
-    answered = true;
-    var q = items()[idx];
-    var ok = isTrue === q.a;
-    Array.prototype.forEach.call(stage.querySelectorAll(".opt"), function (b) {
-      b.disabled = true;
-      var bi = +b.getAttribute("data-i");
-      if ((bi === 0) === q.a) b.classList.add("correct");
-      if (b === btn && !ok) b.classList.add("wrong");
-    });
-    if (ok) score += 1;
-    log.push({ q: q.q, right: q.a ? "صح" : "غلط", mine: isTrue ? "صح" : "غلط", ok: ok });
-    feedback(ok, q.a ? "صح" : "غلط", isTrue === q.a ? "" : (isTrue ? "صح" : "غلط"));
-  }
-
-  function checkFill(value) {
-    if (answered) return;
-    var typed = String(value || "").trim();
-    var input = document.getElementById("ansInput");
-    if (!typed) {
-      if (input) { input.focus(); input.classList.add("shake"); setTimeout(function () { input.classList.remove("shake"); }, 400); }
-      return;
-    }
-    answered = true;
-    var q = items()[idx];
-    var ok = norm(typed) === norm(q.a);
-    if (!ok && q.alts) {
-      q.alts.forEach(function (alt) { if (norm(typed) === norm(alt)) ok = true; });
-    }
-    if (ok) score += 1;
-    log.push({ q: q.q, right: q.a, mine: typed, ok: ok });
-    if (input) { input.disabled = true; input.classList.add(ok ? "ans-ok" : "ans-bad"); }
-    var btn = document.getElementById("ansBtn");
-    if (btn) btn.parentNode.removeChild(btn);
-    feedback(ok, q.a, ok ? "" : typed);
-  }
-
-  function checkMatch(map, wordBtns, meanBtns) {
-    if (answered) return;
-    var q = items()[idx];
-    var unanswered = q.pairs.some(function (p, i) { return map[i] === undefined; });
-    if (unanswered) {
-      var m = stage.querySelector(".match");
-      if (m) { m.classList.add("shake"); setTimeout(function () { m.classList.remove("shake"); }, 400); }
-      return;
-    }
-    answered = true;
-    removeCheck();
-    var rightCount = 0;
-    q.pairs.forEach(function (p, wi) {
-      var ok = map[wi] === wi;
-      if (ok) rightCount += 1;
-      score += ok ? 1 : 0;
-      log.push({ q: "مطابقة: " + p[0], right: p[1], mine: q.pairs[map[wi]][1], ok: ok });
-    });
-    wordBtns.forEach(function (b, wi) {
-      b.className = "match-item " + (map[wi] === wi ? "done" : "bad");
-    });
-    meanBtns.forEach(function (b) {
-      b.disabled = true;
-    });
-    var allOk = rightCount === q.pairs.length;
-    var box = el("div", "explain" + (allOk ? "" : " bad"));
-    box.appendChild(el("p", "explain-head", allOk ? "كل الكلمات صح ✓" : "الروابط الصح:"));
-    if (!allOk) {
-      q.pairs.forEach(function (p, wi) {
-        if (map[wi] !== wi) box.appendChild(el("p", "explain-body q-en", p[0] + " = " + p[1]));
-      });
-    }
-    box.appendChild(el("p", "explain-body", "صح " + ar(rightCount) + " من " + ar(q.pairs.length)));
-    stage.appendChild(box);
-
-    var next = el("button", "btn primary quiz-next", idx === items().length - 1 ? "شوف الدرجة" : "السؤال التالي");
-    next.type = "button";
-    next.addEventListener("click", function () {
-      if (idx === items().length - 1) { result(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
-      idx += 1;
-      question();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-    stage.appendChild(next);
-    next.focus();
-  }
-
-  function removeCheck() {
-    Array.prototype.forEach.call(stage.querySelectorAll(".btn"), function (b) {
-      if (/^(تحقق|سلّم)/.test(b.textContent)) b.parentNode.removeChild(b);
-    });
-  }
-
-  function checkOrder(mine) {
-    if (answered) return;
-    answered = true;
-    removeCheck();
-    var q = items()[idx];
-    var ok = norm(mine) === norm(q.a);
-    if (ok) score += 1;
-    log.push({ q: "ترتيب: " + q.words.join(" / "), right: q.a, mine: mine, ok: ok });
-    feedback(ok, q.a, ok ? "" : mine);
-  }
-
-  function ok0(t, q) {
-    var w = String(t).trim() ? String(t).trim().split(/\s+/).length : 0;
-    var low = norm(t), f = 0;
-    (q.need || []).forEach(function (x) { if (low.indexOf(norm(x)) >= 0) f += 1; });
-    return w >= q.minWords && f >= (q.minNeed || (q.need || []).length);
-  }
-
-  function checkWrite(value) {
-    if (answered) return;
-    var typed = String(value || "").trim();
-    var q = items()[idx];
-    var words = typed ? typed.split(/\s+/).length : 0;
-    if (words < 5) {
-      var a = document.getElementById("writeArea");
-      if (a) { a.focus(); a.classList.add("shake"); setTimeout(function () { a.classList.remove("shake"); }, 400); }
-      return;
-    }
-    answered = true;
-    removeCheck();
-    var ta = document.getElementById("writeArea");
-    if (ta) { ta.disabled = true; ta.classList.add(ok0(typed, q) ? "ans-ok" : ""); }
-    var low = norm(typed);
-    var found = 0;
-    (q.need || []).forEach(function (w) { if (low.indexOf(norm(w)) >= 0) found += 1; });
-    var lenOk = words >= q.minWords;
-    var wordsOk = found >= (q.minNeed || (q.need || []).length);
-    var ok = lenOk && wordsOk;
-    if (ok) score += 1;
-    var note;
-    if (!lenOk && !wordsOk) note = "كتابتك " + ar(words) + " كلمة، والمطلوب " + ar(q.minWords) + " على الأقل. وكمان استخدم كلمات الترتيب: " + (q.need || []).join(" - ") + ".";
-    else if (!lenOk) note = "كتابتك " + ar(words) + " كلمة، والمطلوب " + ar(q.minWords) + " على الأقل.";
-    else if (!wordsOk) note = "استخدم كلمات الترتيب: " + (q.need || []).join(" - ") + ".";
-    else note = "طول الكتابة وكلمات الترتيب موجودين. التصحيح الآلي مش بيحكم على المحتوى نفسه، فقارن كتابتك بالنموذج اللي تحت.";
-    log.push({ q: "كتابة: " + q.q, right: "المطلوب " + ar(q.minWords) + " كلمة على الأقل + كلمات الترتيب", mine: ar(words) + " كلمة", ok: ok });
-    feedback(ok, "", "", note, q.model);
-  }
-
-  function result() {
-    fill.style.width = "100%";
-    var total = totalPoints();
-    level().total = total;
-    scores[level().id] = score;
-    finished[level().id] = true;
-    count.textContent = "خلصت امتحان مستوى " + level().name;
-    scoreEl.style.display = "";
-    scoreEl.textContent = "الدرجة: " + ar(score) + " من " + ar(total);
-    renderTabs();
-
-    var pct = Math.round(score / total * 100);
-    var msg = pct === 100 ? "ممتاز! كل حاجة صح." :
-      pct >= 85 ? "ممتاز، باقي مراجعة صغيرة." :
-      pct >= 70 ? "كويس جدًا، راجع الأخطاء اللي تحت." :
-      pct >= 50 ? "مقبول، راجع كلمات الوحدة وظروف التكرار تاني." :
-      "محتاج تراجع الوحدة من الأول، وبعدها جرّب تاني.";
-
-    stage.innerHTML = "";
-    var card = el("div", "score-card");
-    var big = el("p", "score-big");
-    big.appendChild(document.createTextNode(ar(score)));
-    big.appendChild(el("span", "score-of", " من " + ar(total)));
-    card.appendChild(big);
-    card.appendChild(el("p", "score-name", "مستوى " + level().name + " — الوحدة الأولى · خامسة ابتدائي"));
-    card.appendChild(el("p", "score-pct", "النسبة: " + ar(pct) + "٪ · الغلط: " + ar(total - score)));
-    card.appendChild(el("p", "score-msg", msg));
-    var otherDone = Object.keys(finished).length;
-    if (otherDone > 1) {
-      var sum = 0;
-      Object.keys(scores).forEach(function (k) { sum += scores[k]; });
-      card.appendChild(el("p", "score-all", "امتحنت " + ar(otherDone) + " من " + ar(LEVELS.length) + " مستويات — مجموعك " + ar(sum) + " نقطة"));
-    }
-    stage.appendChild(card);
-
-    var wrong = log.filter(function (w) { return !w.ok; });
-    var box = el("div", "review");
-    box.appendChild(el("p", "review-title", wrong.length ? "الأخطاء والإجابة الصح:" : "مفيش ولا غلطة — كل الإجابات صح."));
-    wrong.forEach(function (w) {
-      var row = el("div", "review-row");
-      row.appendChild(el("p", "review-q q-en", w.q));
-      row.appendChild(mixed("review-a", "الصح: ", w.right));
-      if (w.mine) row.appendChild(mixed("review-why", "إجابتك: ", w.mine));
-      box.appendChild(row);
-    });
-    stage.appendChild(box);
-
-    var again = el("button", "btn primary quiz-next", "جرّب المستوى ده تاني");
-    again.type = "button";
-    again.addEventListener("click", function () { startLevel(); window.scrollTo({ top: 0, behavior: "smooth" }); });
-    stage.appendChild(again);
-
-    var links = el("div", "quiz-links");
-    var l0 = el("a", "btn ghost", "الصفحة الرئيسية");
-    l0.href = "index.html";
-    links.appendChild(l0);
-    var other = li === 0 ? 1 : 0;
-    if (LEVELS[other]) {
-      var l1 = el("button", "btn ghost", "امتحن مستوى " + LEVELS[other].name);
-      l1.type = "button";
-      l1.addEventListener("click", function () { li = other; startLevel(); window.scrollTo({ top: 0, behavior: "smooth" }); });
-      links.appendChild(l1);
-    }
-    stage.appendChild(links);
-  }
-
-  startLevel();
-})();
-</script>
+<script src="assets/quiz-p5-u1.js?v=1"></script>
 </body>
 </html>
