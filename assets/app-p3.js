@@ -62,6 +62,7 @@
 
   function render(push) {
     var it = items[idx];
+    var myIdx = idx;
     counter.textContent = ar(idx + 1) + " / " + ar(items.length);
     prevBtn.disabled = idx === 0;
     nextBtn.disabled = idx === items.length - 1;
@@ -71,12 +72,14 @@
     var next = src(it.page);
     var loader = new Image();
     loader.onload = function () {
+      if (myIdx !== idx) return;
       img.src = next;
       img.alt = it.label + " — " + title;
       skeleton.classList.add("hidden");
       requestAnimationFrame(function () { img.classList.add("ready"); });
     };
     loader.onerror = function () {
+      if (myIdx !== idx) return;
       img.src = next;
       img.alt = it.label + " — " + title;
       skeleton.classList.add("hidden");
