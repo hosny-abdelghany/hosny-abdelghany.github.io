@@ -59,10 +59,12 @@ window.ExamReport = (function () {
     return url;
   }
 
+  /* بنبعت JSON بنوع محتوى بسيط (text/plain) عشان المتصفح مايعملش preflight،
+     و Apps Script بيقرا نفس المحتوى عادي من e.postData.contents */
   function postJson(url, obj) {
     return fetch(url, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "text/plain;charset=UTF-8" },
       body: JSON.stringify(obj)
     }).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
