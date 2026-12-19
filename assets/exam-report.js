@@ -68,7 +68,16 @@ window.ExamReport = (function () {
       body: JSON.stringify(obj)
     }).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
-      return r;
+      return r.text().then(function (t) {
+        var body = {};
+        try { body = JSON.parse(t); } catch (e) { body = {}; }
+        if (body && body.ok === false) {
+          var err = new Error(body.error || "السيرفر رفض النتيجة");
+          err.serverError = true;
+          throw err;
+        }
+        return body;
+      });
     });
   }
 
@@ -93,6 +102,7 @@ window.ExamReport = (function () {
   function viaWebhook(text, p) {
     if (!CFG.webhook) return Promise.resolve(false);
     return postJson(CFG.webhook, {
+      token: CFG.reportToken || "",
       text: text,
       student: p.student || "",
       grade: p.grade || CFG.grade || "",
