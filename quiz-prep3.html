@@ -4,38 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>امتحان إلكتروني — الصف الثالث الإعدادي | مستر حسني عبدالغني</title>
-<meta name="description" content="امتحان إلكتروني على الوحدات الست للصف الثالث الإعدادي — ٩٦ سؤال: اختيار من متعدد وتصحيح خطأ، تصحيح فوري، درجة من ١٦ لكل وحدة، وملخص بالأخطاء والإجابات الصح، من غير تسجيل.">
+<meta name="description" content="امتحان إلكتروني على الوحدات الست للصف الثالث الإعدادي — ٩٦ سؤال: اختيار من متعدد وتصحيح خطأ، ١٦ سؤال لكل وحدة، الدرجة بتظهر في الآخر، وابعت نتيجتك لمستر حسني على واتساب، من غير تسجيل.">
 <meta name="theme-color" content="#8c1c24">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1c24'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23fdf7ee' font-family='serif'%3E%D8%AD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css?v=12">
 <style>
-.ex-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.ex-tab{
-  flex:0 0 auto;display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;
-  border-radius:999px;border:1px solid #ded0bf;background:#fff;color:var(--maroon-dark);
-  font-family:inherit;font-weight:800;font-size:.86rem;cursor:pointer;
-}
-.ex-tab[aria-current="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff}
-.ex-tab .tab-score{font-size:.72rem;font-weight:800;background:#e3efe9;color:#1f6f5c;border-radius:999px;padding:1px 7px}
-.ex-tab[aria-current="true"] .tab-score{background:rgba(255,255,255,.22);color:#fff}
-.ex-type{margin:0 0 6px;font-size:.74rem;font-weight:800;color:#1f6f5c;background:#e3efe9;border:1px solid #cfe2d9;border-radius:999px;padding:2px 10px;display:inline-block}
-.q-text.q-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;font-size:1.06rem;line-height:1.75}
-.opt.opt-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif}
-.ans-wrap{display:grid;gap:0}
-.ans-input{
-  width:100%;min-height:52px;border-radius:12px;border:1px solid #ded0bf;background:#fff;
-  padding:10px 14px;font-size:1rem;color:var(--ink);
-  direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;
-}
-.ans-input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--maroon)}
-.ans-input.ans-ok{border-color:#1f6f5c;background:#eaf5f0}
-.ans-input.ans-bad{border-color:#b3261e;background:#fdeeec}
-.ans-hint{margin:8px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
-.explain-body.q-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;color:var(--ink);font-weight:700}
-.review-q.q-en,.review-a.q-en,.review-why.q-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif}
-.score-all{margin:6px 0 0;font-size:.85rem;font-weight:700;color:var(--maroon-dark)}
-.shake{animation:sh .35s}
-@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.q-en{direction:ltr;text-align:left}
+.opt-text.q-en{direction:ltr;text-align:left}
+.opts.units{grid-template-columns:1fr 1fr}
+.hint{margin:8px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
+.score-all{margin:6px 0 0;font-size:.85rem;font-weight:800;color:var(--maroon-dark)}
 </style>
 </head>
 <body class="quiz-body">
@@ -53,21 +31,19 @@
     <a class="back-link" href="index.html">→ الرئيسية</a>
     <p class="quiz-eyebrow">امتحان إلكتروني</p>
     <h1 class="quiz-title">امتحان اللغة الإنجليزية — الصف الثالث الإعدادي</h1>
-    <p class="quiz-sub">٩٦ سؤال على الوحدات الست: اختيار من متعدد وتصحيح خطأ · التصحيح فوري · من غير تسجيل</p>
+    <p class="quiz-sub">ست وحدات · ١٦ سؤال لكل وحدة · الدرجة بتظهر في الآخر · من غير تسجيل</p>
   </div>
-
-  <nav class="ex-tabs" id="exTabs" aria-label="اختيار الوحدة"></nav>
 
   <section id="quiz" class="quiz-box" aria-live="polite">
     <div class="quiz-top">
-      <span class="quiz-count" id="qCount">سؤال ١ من ١٦</span>
-      <span class="quiz-score" id="qScore" style="display:none">الدرجة: ٠</span>
+      <span class="quiz-count" id="qCount">قبل ما نبدأ</span>
+      <span class="quiz-score" id="qScore">الدرجة: ٠</span>
     </div>
     <div class="bar"><span id="barFill"></span></div>
     <div id="qStage"></div>
   </section>
 
-  <p class="quiz-note">كل وحدة امتحان لوحده: ١٦ سؤال (١٠ اختيار من متعدد + ٦ تصحيح خطأ). مفيش تسجيل ولا حساب، ومفيش أي حاجة بتتخزن على جهازك.</p>
+  <p class="quiz-note">كل وحدة امتحان لوحدها: ١٦ سؤال (١٠ اختيار من متعدد + ٦ تصحيح خطأ). مفيش تسجيل ولا حساب، ومفيش أي حاجة بتتخزن على جهازك. النتيجة بتوصل لمستر حسني بس لما تدوس زرار الإرسال بعد الامتحان.</p>
 </main>
 
 <footer class="site-footer">
@@ -77,7 +53,7 @@
   </div>
 </footer>
 
-<script src="assets/q-prep3.js?v=1"></script>
-<script src="assets/quiz-prep3.js?v=2"></script>
+<script src="assets/q-prep3.js?v=2"></script>
+<script src="assets/quiz-prep3.js?v=3"></script>
 </body>
 </html>
