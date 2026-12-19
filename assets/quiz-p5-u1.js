@@ -473,28 +473,29 @@
     advance();
   }
 
-  function reportPayload() {
-    var total = levelPts();
-    return {
-      student: student,
-      grade: "خامسة ابتدائي",
-      unit: "الوحدة الأولى — Food, Nature, and Culture",
-      level: level().name,
-      score: score,
-      total: total,
-      totalText: TOTAL_WORDS[total] || ar(total),
-      wrong: total - score,
-      page: "quiz-p5-u1.html"
-    };
+  function stamp() {
+    var d = new Date();
+    try {
+      return new Intl.DateTimeFormat("ar-EG", {
+        timeZone: "Africa/Cairo",
+        weekday: "long", day: "numeric", month: "long", year: "numeric",
+        hour: "numeric", minute: "2-digit"
+      }).format(d);
+    } catch (e) {
+      return d.toISOString();
+    }
   }
 
   function waLink() {
     var total = levelPts();
-    var msg = "امتحان الوحدة الأولى — Food, Nature, and Culture (الصف الخامس الابتدائي)\n" +
+    var msg = "نتيجة امتحان إلكتروني\n" +
+      "الصف: خامسة ابتدائي\n" +
+      "الوحدة: الوحدة الأولى — Food, Nature, and Culture\n" +
       "المستوى: " + level().name + "\n" +
-      "الاسم: " + student + "\n" +
+      "الطالب: " + student + "\n" +
       "الدرجة: " + ar(score) + " من " + (TOTAL_WORDS[total] || ar(total)) + "\n" +
-      "عدد الغلط: " + ar(total - score);
+      "عدد الغلط: " + ar(total - score) + "\n" +
+      "التاريخ: " + stamp();
     return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg).replace(/%20/g, "+");
   }
 
@@ -551,23 +552,16 @@
     }
     stage.appendChild(card);
 
-    var payload = reportPayload();
-    var manualUrl = (window.ExamReport && window.ExamReport.manualLink)
-      ? window.ExamReport.manualLink(payload) : waLink();
-
-    var status = el("p", "report-status", "بنبعت نتيجتك لمستر حسني...");
-    status.id = "reportStatus";
-    stage.appendChild(status);
+    var warn = el("p", "wa-warn", "من غير ما تبعت النتيجة، مستر حسني مش هيعرف درجتك.");
+    stage.appendChild(warn);
 
     var send = el("a", "btn wa-btn", "ابعت النتيجة لمستر حسني");
-    send.href = manualUrl;
+    send.href = waLink();
     send.target = "_blank";
     send.rel = "noopener";
-    send.style.display = "none";
     stage.appendChild(send);
 
     var note = el("p", "wa-note", "هيفتح واتساب برسالة فيها اسمك ودرجتك، وانت اللي بتدوس إرسال جوه واتساب.");
-    note.style.display = "none";
     stage.appendChild(note);
 
     var reveal = el("div", "after-send");
@@ -616,29 +610,6 @@
     function openIt() { reveal.hidden = false; }
     send.addEventListener("click", openIt);
     again2.addEventListener("click", openIt);
-
-    function autoFailed(msg) {
-      status.className = "report-status fail";
-      status.textContent = msg || "الإرسال التلقائي ما اشتغلش دلوقتي. دوس الزرار اللي تحت وابعت النتيجة بنفسك.";
-      send.style.display = "";
-      note.style.display = "";
-    }
-
-    if (window.ExamReport && window.ExamReport.send) {
-      window.ExamReport.send(payload).then(function (r) {
-        if (r && r.ok) {
-          status.className = "report-status ok";
-          status.textContent = "النتيجة اتبعتت لمستر حسني تلقائي ✓";
-          reveal.hidden = false;
-        } else if (r && r.reason === "not-configured") {
-          autoFailed("الإرسال التلقائي لسه مش متفعّل عند مستر حسني. دوس الزرار وابعت النتيجة بنفسك.");
-        } else {
-          autoFailed();
-        }
-      }).catch(function () { autoFailed(); });
-    } else {
-      autoFailed("الإرسال التلقائي مش متاح على الصفحة دي. دوس الزرار اللي تحت وابعت النتيجة بنفسك.");
-    }
   }
 
   start();
