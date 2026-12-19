@@ -630,6 +630,8 @@
           status.className = "report-status ok";
           status.textContent = "النتيجة اتبعتت لمستر حسني تلقائي ✓";
           reveal.hidden = false;
+        } else if (r && r.reason === "not-configured") {
+          autoFailed("الإرسال التلقائي لسه مش متفعّل عند مستر حسني. دوس الزرار وابعت النتيجة بنفسك.");
         } else {
           autoFailed();
         }
