@@ -9,6 +9,13 @@
 
 var SHEET_NAME = "نتائج الامتحانات";
 
+/* لو فتحت لينك الـ Web app في المتصفح، المفروض تشوف الرسالة دي — يعني التركيب تمام */
+function doGet() {
+  return ContentService
+    .createTextOutput("الشيت جاهز — بيستقبل نتائج الامتحانات.")
+    .setMimeType(ContentService.MimeType.TEXT);
+}
+
 function doPost(e) {
   var data = {};
   try {
@@ -18,6 +25,11 @@ function doPost(e) {
   }
 
   var ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) {
+    return ContentService
+      .createTextOutput(JSON.stringify({ ok: false, error: "السكربت مش مربوط بالشيت. اعمله من Extensions ← Apps Script جوه الشيت نفسه." }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
   var sh = ss.getSheetByName(SHEET_NAME) || ss.insertSheet(SHEET_NAME);
   if (sh.getLastRow() === 0) {
     sh.appendRow(["التاريخ", "الصف", "الوحدة", "المستوى", "الطالب", "الدرجة", "من", "الغلط", "الصفحة"]);
