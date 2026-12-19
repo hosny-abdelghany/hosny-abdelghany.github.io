@@ -473,6 +473,21 @@
     advance();
   }
 
+  function reportPayload() {
+    var total = levelPts();
+    return {
+      student: student,
+      grade: "خامسة ابتدائي",
+      unit: "الوحدة الأولى — Food, Nature, and Culture",
+      level: level().name,
+      score: score,
+      total: total,
+      totalText: TOTAL_WORDS[total] || ar(total),
+      wrong: total - score,
+      page: "quiz-p5-u1.html"
+    };
+  }
+
   function waLink() {
     var total = levelPts();
     var msg = "امتحان الوحدة الأولى — Food, Nature, and Culture (الصف الخامس الابتدائي)\n" +
@@ -536,16 +551,23 @@
     }
     stage.appendChild(card);
 
-    var warn = el("p", "wa-warn", "من غير ما تبعت النتيجة، مستر حسني مش هيعرف درجتك.");
-    stage.appendChild(warn);
+    var payload = reportPayload();
+    var manualUrl = (window.ExamReport && window.ExamReport.manualLink)
+      ? window.ExamReport.manualLink(payload) : waLink();
+
+    var status = el("p", "report-status", "بنبعت نتيجتك لمستر حسني...");
+    status.id = "reportStatus";
+    stage.appendChild(status);
 
     var send = el("a", "btn wa-btn", "ابعت النتيجة لمستر حسني");
-    send.href = waLink();
+    send.href = manualUrl;
     send.target = "_blank";
     send.rel = "noopener";
+    send.style.display = "none";
     stage.appendChild(send);
 
     var note = el("p", "wa-note", "هيفتح واتساب برسالة فيها اسمك ودرجتك، وانت اللي بتدوس إرسال جوه واتساب.");
+    note.style.display = "none";
     stage.appendChild(note);
 
     var reveal = el("div", "after-send");
@@ -594,6 +616,27 @@
     function openIt() { reveal.hidden = false; }
     send.addEventListener("click", openIt);
     again2.addEventListener("click", openIt);
+
+    function autoFailed(msg) {
+      status.className = "report-status fail";
+      status.textContent = msg || "الإرسال التلقائي ما اشتغلش دلوقتي. دوس الزرار اللي تحت وابعت النتيجة بنفسك.";
+      send.style.display = "";
+      note.style.display = "";
+    }
+
+    if (window.ExamReport && window.ExamReport.send) {
+      window.ExamReport.send(payload).then(function (r) {
+        if (r && r.ok) {
+          status.className = "report-status ok";
+          status.textContent = "النتيجة اتبعتت لمستر حسني تلقائي ✓";
+          reveal.hidden = false;
+        } else {
+          autoFailed();
+        }
+      }).catch(function () { autoFailed(); });
+    } else {
+      autoFailed("الإرسال التلقائي مش متاح على الصفحة دي. دوس الزرار اللي تحت وابعت النتيجة بنفسك.");
+    }
   }
 
   start();
