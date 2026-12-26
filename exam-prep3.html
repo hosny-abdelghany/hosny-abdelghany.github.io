@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>امتحان اللغة الإنجليزية — تالتة إعدادي على نمط الوزارة | مستر حسني عبدالغني</title>
+<meta name="description" content="امتحان إلكتروني للصف الثالث الإعدادي على نمط النماذج الاسترشادية للوزارة — ٧ أقسام و٣٠ درجة: اختيار من متعدد، فهم مقروء، القصة، إعادة صياغة، تصحيح الصيغة، حوار، تعبير. نموذج جديد كل مرة بضغطة، والدرجة تظهر فورًا مع زرار إرسال على واتساب.">
+<meta name="theme-color" content="#8c1c24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1c24'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23fdf7ee' font-family='serif'%3E%D8%AD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css?v=12">
+<style>
+.q-en{direction:ltr;text-align:left}
+.opt-text.q-en{direction:ltr;text-align:left}
+.hint{margin:10px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
+.passage{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.passage-title{margin:0 0 6px;font-weight:800;color:var(--maroon-dark);font-size:.92rem;direction:ltr;text-align:left}
+.passage-body{margin:0;direction:ltr;text-align:left;font-size:.97rem;line-height:1.9;color:var(--ink)}
+.dialogue-line{margin:0 0 10px;padding:9px 12px;border-right:4px solid var(--gold);background:var(--cream);border-radius:10px;font-size:.95rem;line-height:1.7;color:var(--maroon-dark)}
+.write-area{width:100%;min-height:150px;border-radius:12px;border:1px solid #ded0bf;background:#fff;padding:10px 14px;font-family:inherit;font-size:1rem;color:var(--ink);direction:ltr;text-align:left;line-height:1.8}
+.write-area:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--maroon)}
+.wc{margin:8px 0 0;font-size:.78rem;color:var(--muted)}
+.score-all{margin:6px 0 0;font-size:.85rem;font-weight:800;color:var(--maroon-dark)}
+.sec-head{margin:0 0 14px;padding:12px 14px;border-radius:14px;background:var(--maroon);color:#fff}
+.sec-name{margin:0;font-weight:800;font-size:1rem;direction:ltr;text-align:left}
+.sec-meta{margin:6px 0 0;font-size:.78rem;color:#f3d9c9}
+.exam-cover{display:block;width:100%;max-width:430px;margin:0 auto 18px;border-radius:16px;box-shadow:0 10px 26px rgba(107,22,29,.18)}
+.new-paper-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 16px}
+</style>
+</head>
+<body class="quiz-body">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div>
+      <p class="brand">مستر حسني عبدالغني</p>
+      <p class="brand-sub">منهج اللغة الإنجليزية — الصف الثالث الإعدادي · الترم الأول</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap quiz-main">
+  <div class="quiz-head">
+    <a class="back-link" href="index.html">→ الرئيسية</a>
+    <p class="quiz-eyebrow">امتحان إلكتروني على نمط الوزارة</p>
+    <h1 class="quiz-title">امتحان اللغة الإنجليزية — تالتة إعدادي</h1>
+    <p class="quiz-sub">٧ أقسام · ٣٠ درجة · نموذج جديد كل مرة بضغطة · الدرجة تظهر في الآخر · من غير تسجيل</p>
+  </div>
+
+  <img id="examCover" class="exam-cover" src="downloads/exam-prep3-cover.png" alt="غلاف امتحان اللغة الإنجليزية — الصف الثالث الإعدادي">
+
+  <div class="new-paper-row">
+    <button id="newPaperBtn" class="btn ghost" type="button">🔄 نموذج جديد بضغطة</button>
+  </div>
+
+  <section id="quiz" class="quiz-box" aria-live="polite">
+    <div class="quiz-top">
+      <span class="quiz-count" id="qCount">قبل ما نبدأ</span>
+      <span class="quiz-score" id="qScore">الدرجة: ٠</span>
+    </div>
+    <div class="bar"><span id="barFill"></span></div>
+    <div id="qStage"></div>
+  </section>
+
+  <p class="quiz-note">الامتحان مبني على شكل النماذج الاسترشادية للوزارة (٧ أقسام / ٣٠ درجة): اختيار من متعدد ٥، فهم مقروء ٦، القصة ٤، إعادة صياغة ٣، تصحيح الصيغة ٣، حوار ٤، تعبير ٥. الدرجة اللي بتظهر في الآخر محسوبة على ٢٥ درجة (الأسئلة الموضوعية)؛ التعبير ٥ درجات بيتبعت نصه لمستر حسني مع النتيجة. مفيش تسجيل ولا حساب، ومفيش أي حاجة بتتخزن على جهازك.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-name">إعداد: مستر حسني عبدالغني — صفحة ٢٠٢٧ لتأسيس وتعليم اللغة الإنجليزية</p>
+    <p class="footer-note">المحتوى مبني على كتاب الوزارة — اللغة الإنجليزية لغة أجنبية أولى.</p>
+  </div>
+</footer>
+
+<script src="assets/prep3-paper.js?v=1"></script>
+<script src="assets/exam-prep3.js?v=1"></script>
+</body>
+</html>
