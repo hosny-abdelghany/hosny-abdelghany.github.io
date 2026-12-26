@@ -87,9 +87,14 @@
   }
 
   function nextBtn(label) {
+    var nb = plainBtn(label);
+    nb.addEventListener("click", function () { advance(); });
+    return nb;
+  }
+
+  function plainBtn(label) {
     var nb = el("button", "btn primary quiz-next", label || "السؤال التالي");
     nb.type = "button";
-    nb.addEventListener("click", function () { advance(); });
     return nb;
   }
 
@@ -222,7 +227,7 @@
     input.setAttribute("placeholder", "اكتب الإجابة بالإنجليزي");
     input.style.direction = "ltr"; input.style.textAlign = "left";
     stage.appendChild(input);
-    var nb = nextBtn();
+    var nb = plainBtn();
     nb.disabled = true;
     nb.addEventListener("click", function () { if (submitFill(input.value)) advance(); });
     input.addEventListener("input", function () { nb.disabled = input.value.trim().length < 1; });
@@ -256,7 +261,7 @@
     area.id = "writeArea";
     area.setAttribute("placeholder", "Write your paragraph here in English...");
     var wc = el("p", "wc", "عدد الكلمات: ٠");
-    var nb = nextBtn("خلّص الامتحان وشوف الدرجة");
+    var nb = plainBtn("خلّص الامتحان وشوف الدرجة");
     nb.disabled = true;
     nb.addEventListener("click", function () { submitWrite(q, area.value); });
     area.addEventListener("input", function () {
