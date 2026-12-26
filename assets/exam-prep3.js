@@ -146,10 +146,12 @@
     countEl.textContent = "سؤال " + ar(doneQuestions() + 1) + " من " + ar(totalQuestions());
     if (qi === 0) { stage.appendChild(sectionHead()); }
     setBar();
-    if (q.passage) {
+    var pass = null;
+    for (var pi = qi; pi >= 0; pi -= 1) { if (curSec().qs[pi].passage) { pass = curSec().qs[pi]; break; } }
+    if (pass) {
       var ps = el("div", "passage");
-      if (q.passageTitle) ps.appendChild(el("p", "passage-title", q.passageTitle));
-      ps.appendChild(el("p", "passage-body", q.passage));
+      if (pass.passageTitle) ps.appendChild(el("p", "passage-title", pass.passageTitle));
+      ps.appendChild(el("p", "passage-body", pass.passage));
       stage.appendChild(ps);
     }
     if (q.ctx) stage.appendChild(el("p", "dialogue-line q-en", q.ctx));
