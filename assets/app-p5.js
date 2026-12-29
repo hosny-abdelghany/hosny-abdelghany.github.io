@@ -50,7 +50,7 @@
   chipData.forEach(function (c) {
     var a = document.createElement("a");
     a.className = "chip-link";
-    a.href = "read-p3.html?u=" + c.k;
+    a.href = "read-p5.html?u=" + c.k;
     a.textContent = c.t;
     if (c.k === key) a.setAttribute("aria-current", "page");
     chips.appendChild(a);
@@ -88,7 +88,7 @@
     loader.src = next;
     preload(idx + 1);
     preload(idx - 1);
-    var url = "read-p3.html?u=" + key + "&p=" + (idx + 1);
+    var url = "read-p5.html?u=" + key + "&p=" + (idx + 1);
     if (push && history.replaceState) history.replaceState(null, "", url);
     if (push) window.scrollTo({ top: 0, behavior: "smooth" });
   }
